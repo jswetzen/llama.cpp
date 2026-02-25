@@ -92,6 +92,7 @@ add_library(llama
             models/llada.cpp
             models/llama-iswa.cpp
             models/llama.cpp
+            models/phonelm.cpp
             models/maincoder.cpp
             models/mamba-base.cpp
             models/mamba.cpp

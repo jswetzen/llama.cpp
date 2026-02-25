@@ -12064,5 +12064,10 @@ def main() -> None:
             logger.info(f"Model successfully exported to {out_path}")
 
 
+
+
+@ModelBase.register("PhoneLMForCausalLM")
+class PhoneLMModel(LlamaModel):
+    model_arch = gguf.MODEL_ARCH.PHONELM
 if __name__ == '__main__':
     main()
